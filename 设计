@@ -1,0 +1,5 @@
+cd c:\Users\wuliu_kp42mbh\Documents\trae_projects\changping
+git init
+git add .
+git commit -m "发布作品集"
+git branch -M main
